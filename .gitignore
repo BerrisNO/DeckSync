@@ -1,0 +1,10 @@
+node_modules/
+dist/
+test/out.mjs
+app.decksync.sdPlugin/bin/
+*.streamDeckPlugin
+logs/
+app.decksync.sdPlugin/logs/
+app.decksync.sdPlugin/profiles/
+notes/
+__pycache__/
